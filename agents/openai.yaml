@@ -1,0 +1,14 @@
+interface:
+  display_name: 学术文献分析助手
+  short_description: 逐篇核验论文观点和原文页码，评估课题相关性与引用价值，生成 Excel 文献汇总表
+  default_prompt: 请使用 $academic-literature-assistant 分析上传的论文，逐条核对页码，结合我的课题给出引用建议并生成
+    Excel 汇总表。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
