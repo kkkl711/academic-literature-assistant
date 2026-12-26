@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.xlsx
+*.docx
+*.pdf
+*.zip
+cache/
+dist/
+*.env

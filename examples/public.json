@@ -1,0 +1,136 @@
+{
+  "topic": "公开题录核验示例  ·  生成式 AI 在教育中的应用与边界",
+  "target": 2,
+  "min_english": 1,
+  "simulation": false,
+  "summary": "仅示范题录和摘要层面的筛选，未读取 PDF，不提供正文引用。",
+  "items": [
+    {
+      "id": "L001",
+      "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+      "authors": "Greg Kestin, Kelly Miller, Anna Klales, Timothy Milbourne, Gregorio Ponti",
+      "author_list": [
+        "Greg Kestin",
+        "Kelly Miller",
+        "Anna Klales",
+        "Timothy Milbourne",
+        "Gregorio Ponti"
+      ],
+      "year": 2025,
+      "kind": "J",
+      "venue": "Scientific Reports",
+      "volume": "15",
+      "pages": "17458",
+      "doi": "10.1038/s41598-025-97652-6",
+      "language": "英文",
+      "translated_title": "AI 辅导与课堂主动学习的比较：真实教学情境中的随机对照研究（意译）",
+      "source": {
+        "provider": "PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40537565/",
+        "checked": "2026-12-26",
+        "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+        "authors": "Greg Kestin, Kelly Miller, Anna Klales, Timothy Milbourne, Gregorio Ponti",
+        "year": 2025,
+        "venue": "Scientific Reports",
+        "volume": "15",
+        "pages": "17458",
+        "doi": "10.1038/s41598-025-97652-6"
+      },
+      "group": "大学课堂实证",
+      "access": "公开文章",
+      "scope": "摘要",
+      "summary": "大学物理课堂的对照试验，关注教学设计与学习表现。",
+      "quality": "期刊研究，PubMed 有记录",
+      "quality_basis": "期刊页面与 PubMed 条目一致。17458 是文章号。未核实期刊分区或影响因子。\nhttps://www.nature.com/articles/s41598-025-97652-6",
+      "points": [
+        4,
+        3,
+        3,
+        4,
+        4
+      ],
+      "reason": "主题直接相关，期刊和索引可核，仅据摘要了解对照设计，近期研究，提供高等教育实证角度。",
+      "details": [
+        {
+          "dimension": "研究边界",
+          "value": "研究情境具体，不能由此推断任意聊天工具对所有年龄段都有效。",
+          "origin": "AI 判断",
+          "location": "期刊摘要及研究情境"
+        },
+        {
+          "dimension": "核对链接",
+          "value": "https://pubmed.ncbi.nlm.nih.gov/40537565/",
+          "origin": "PubMed",
+          "location": "2026-12-26"
+        }
+      ],
+      "style": "GB/T 7714—2015",
+      "citation": "KESTIN G, MILLER K, KLALES A, et al. AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting[J]. Scientific Reports, 2025, 15: 17458.",
+      "citation_checked": true,
+      "abstract_summary": "随机比较大学物理课程中的 AI 辅导与课堂主动学习，同时考察学习表现与学习感受。",
+      "citation_no": 1
+    },
+    {
+      "id": "L002",
+      "title": "ChatGPT/生成式人工智能对基础教育之“基础”的颠覆与重置",
+      "authors": "李政涛",
+      "author_list": [
+        "李政涛"
+      ],
+      "year": 2023,
+      "kind": "J",
+      "venue": "华东师范大学学报(教育科学版)",
+      "volume": "41",
+      "issue": "7",
+      "pages": "47-55",
+      "doi": "10.16382/j.cnki.1000-5560.2023.07.005",
+      "language": "中文",
+      "source": {
+        "provider": "华东师范大学学报（教育科学版）",
+        "url": "https://xbjk.ecnu.edu.cn/CN/abstract/abstract10973.shtml",
+        "checked": "2026-12-26",
+        "title": "ChatGPT/生成式人工智能对基础教育之“基础”的颠覆与重置",
+        "authors": "李政涛",
+        "year": 2023,
+        "venue": "华东师范大学学报（教育科学版）",
+        "volume": "41",
+        "issue": "7",
+        "pages": "47-55",
+        "doi": "10.16382/j.cnki.1000-5560.2023.07.005"
+      },
+      "group": "基础教育理论",
+      "scope": "摘要",
+      "access": "可访问摘要",
+      "summary": "从教育目标和价值判断讨论技术在基础教育中的使用边界。",
+      "quality": "期刊原始页面可查",
+      "quality_basis": "期刊详细题录与另一刊物参考文献第 8 条的作者、题名、刊名、年期页相合。卷与 DOI 由期刊提供。未核实收录分区。\nhttps://jykx.lnnu.edu.cn/CN/abstract/abstract576.shtml",
+      "points": [
+        4,
+        3,
+        2,
+        3,
+        4
+      ],
+      "reason": "教育边界直接相关，出处可查，摘要支持理论讨论，需留意技术演进，补充基础教育视角。",
+      "details": [
+        {
+          "dimension": "与 L001 的关系",
+          "value": "讨论的教育阶段和问题不同。本文可补充教育目标视角，不能直接印证或否定大学课堂效果。",
+          "origin": "AI 判断",
+          "location": "两篇摘要"
+        },
+        {
+          "dimension": "核对链接",
+          "value": "https://xbjk.ecnu.edu.cn/CN/abstract/abstract10973.shtml",
+          "origin": "华东师范大学学报（教育科学版）",
+          "location": "2026-12-26"
+        }
+      ],
+      "style": "GB/T 7714—2015",
+      "citation": "李政涛. ChatGPT/生成式人工智能对基础教育之“基础”的颠覆与重置[J]. 华东师范大学学报(教育科学版), 2023, 41(7): 47-55.",
+      "citation_checked": true,
+      "abstract_summary": "探讨基础教育如何回应生成式人工智能带来的变化，关注教育自身对技术使用的规范作用。",
+      "citation_no": 2
+    }
+  ]
+}
