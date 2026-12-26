@@ -1,0 +1,45 @@
+test_duplicates (test_core.LibraryTest.test_duplicates) ... ok
+test_fake_data_never_enters_real (test_core.LibraryTest.test_fake_data_never_enters_real) ... ok
+test_independent_source (test_core.LibraryTest.test_independent_source) ... ok
+test_limits (test_core.LibraryTest.test_limits) ... ok
+test_link_not_sufficient (test_core.LibraryTest.test_link_not_sufficient) ... ok
+test_network_policy (test_core.LibraryTest.test_network_policy) ... ok
+test_quota_and_insufficient (test_core.LibraryTest.test_quota_and_insufficient) ... ok
+test_ranking_and_diversity (test_core.LibraryTest.test_ranking_and_diversity) ... ok
+test_25_interrupted_then_replace_3 (test_flow.FlowTest.test_25_interrupted_then_replace_3) ... ok
+test_empty (test_flow.FlowTest.test_empty) ... ok
+test_formats (test_flow.FlowTest.test_formats) ... ok
+test_literal_and_link (test_flow.FlowTest.test_literal_and_link) ... ok
+test_no_cache_no_quote (test_flow.FlowTest.test_no_cache_no_quote) ... ok
+test_partial_and_damaged (test_flow.FlowTest.test_partial_and_damaged) ... ok
+test_unrelated_project (test_flow.FlowTest.test_unrelated_project) ... ok
+test_abstract_summary_is_not_an_original (test_reading.ReadingTest.test_abstract_summary_is_not_an_original) ... ok
+test_cannot_compare_one_paper_twice (test_reading.ReadingTest.test_cannot_compare_one_paper_twice) ... ok
+test_checked_table_prints_and_links (test_reading.ReadingTest.test_checked_table_prints_and_links) ... ok
+test_comparison_links_and_restore (test_reading.ReadingTest.test_comparison_links_and_restore) ... ok
+test_long_archive_and_literal_text (test_reading.ReadingTest.test_long_archive_and_literal_text) ... ok
+test_missing_cache_hides_conclusion (test_reading.ReadingTest.test_missing_cache_hides_conclusion) ... ok
+test_partial_reference_list_suppresses_orphan_examples (test_reading.ReadingTest.test_partial_reference_list_suppresses_orphan_examples) ... ok
+test_reference_order (test_reading.ReadingTest.test_reference_order) ... ok
+test_replaced_evidence_invalidates_comparison (test_reading.ReadingTest.test_replaced_evidence_invalidates_comparison) ... ok
+test_reserve_does_not_fill_shortfall (test_reading.ReadingTest.test_reserve_does_not_fill_shortfall) ... ok
+test_reverse_empty_has_no_fictitious_reading_task (test_reading.ReadingTest.test_reverse_empty_has_no_fictitious_reading_task) ... ok
+test_revision_with_same_id_cannot_reuse_conclusion (test_reading.ReadingTest.test_revision_with_same_id_cannot_reuse_conclusion) ... ok
+test_table_requires_visual_check (test_reading.ReadingTest.test_table_requires_visual_check) ... ok
+test_visible_order_independent_of_storage_order (test_reading.ReadingTest.test_visible_order_independent_of_storage_order) ... ok
+test_contradictory_doi_disqualifies_both (test_regression.Regression.test_contradictory_doi_disqualifies_both) ... ok
+test_lost_attachment (test_regression.Regression.test_lost_attachment) ... ok
+test_migration (test_regression.Regression.test_migration) ... ok
+test_no_duplicate_formal_references_without_topic (test_regression.Regression.test_no_duplicate_formal_references_without_topic) ... ok
+test_no_score_on_bad_metadata (test_regression.Regression.test_no_score_on_bad_metadata) ... ok
+test_partial_swap_keeps_others (test_regression.Regression.test_partial_swap_keeps_others) ... ok
+test_public_source_records (test_regression.Regression.test_public_source_records) ... ok
+test_reverse_uses_only_evidence_metrics (test_regression.Regression.test_reverse_uses_only_evidence_metrics) ... ok
+test_swap_is_not_allowed_to_break_language_requirement (test_regression.Regression.test_swap_is_not_allowed_to_break_language_requirement) ... ok
+test_switching_simulation_blocked (test_regression.Regression.test_switching_simulation_blocked) ... ok
+test_zero_records_do_not_create_charts (test_regression.Regression.test_zero_records_do_not_create_charts) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 10.956s
+
+OK

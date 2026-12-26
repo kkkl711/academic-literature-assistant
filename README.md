@@ -2,6 +2,8 @@
 
 **V2.1.0 · 中文优先 · MIT 开源**
 
+[版本记录与工作日志](CHANGELOG.md)　·　[验证范围](VALIDATION.md)　·　[正式发布页](https://github.com/kkkl711/academic-literature-assistant/releases/tag/v2.1.0)
+
 给题目找文献，给 PDF 读文献，给观点查证据。默认把结果归入一份 Excel，让你先看到值得读的文章、选择依据、能回到原文的观点以及还差的材料。没有专门网站，不要求注册服务账号或购买额外 API Key。宿主 AI、联网、OCR 和数据库许可由你所使用的平台提供。
 
 ## 一键安装
